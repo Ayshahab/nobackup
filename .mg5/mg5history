@@ -1,0 +1,54 @@
+y
+install pythia8
+exit
+no
+n
+set auto_update 0
+install pythia8
+y
+exit
+n
+exit
+isntall pythia8
+install pythia8
+y
+exit
+set pythia8_path
+ exit
+n
+install pythia8
+y
+ which pythia8
+pythia8 --version
+set pythia8path
+ set pythia8_path
+exit
+n
+install pythia8
+ls
+ exit
+launch
+set nb_core 1
+save options
+exit
+n
+set auto_update 0
+install pythia8
+y
+exit
+install delphes
+exit
+install root
+exit
+which(root)
+ which ROOT
+which(ROOT)
+exit
+install Delphes
+exit
+install Delphes
+ls
+exit
+display plugin
+exit
+n

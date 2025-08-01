@@ -1,0 +1,436 @@
+exit
+TFile *_file0 = TFile::Open("wplusjet.root")
+.ls
+event->Print()
+events->Print()
+source /cvmfs/sft.cern.ch/lcg/views/LCG_105/x86_64-el9-gcc11-opt/setup.sh.q
+.q
+.?
+.q
+.q
+.q
+.q
+.q
+#include "HepMC/IO_GenEvent.h"
+#include "HepMC/GenEvent.h"
+HepMC::IO_GenEvent ascii_in("tag_1_pythia8_events.hepmc", std::ios::in);HepMC::GenEvent* evt = ascii_in.read_next_event();evt->print();
+HepMC::IO_GenEvent ascii_in("tag_1_pythia8_events.hepmc", std::ios::in);
+HepMC::GenEvent* evt = ascii_in.read_next_event();
+evt->print();
+.q
+#include "HepMC/IO_GenEvent.h"
+#include "HepMC/GenEvent.h"
+HepMC::IO_GenEvent ascii_in("tag_1_pythia8_events.hepmc", std::ios::in);
+HepMC::GenEvent* evt = ascii_in.read_next_event();
+evt->print();
+.q
+TFile *_file0 = TFile::Open("GEN.root")
+Events->Print()
+ tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-session tmuch attach-sess
+.q
+TFile *_file0 = TFile::Open("NANOAODSIM.root")
+TBrowser b;
+TTree* t = (TTree*)_file0->Get("Events");
+t->Print()
+root -l MINIAODSI,.roto
+root -l MINIAODSIM.root
+root -1 MINIAODSIM.root
+exit
+.q
+TFile *_file0 = TFile::Open("MINIAODSIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("AODSIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("SIM.root")
+TFile *_file0 = TFile::Open("SIM.root")
+Events->GetEntries()
+TTree* t = (TTree*)_file0->Get("Events");
+t->Print();
+.q
+TFile *_file0 = TFile::Open("GEN.root")
+TTree* t = (TTree*)_file0->Get("Events");
+t->Print();
+.q
+TFile *_file0 = TFile::Open("SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("B3B5159E-940E-2349-8A7D-C80943DBC100.root")
+TTree* t = Events;
+t->Print();
+.q
+TFile *_file0 = TFile::Open("histograms.root")
+.q
+TFile *_file0 = TFile::Open("wplus-Run3_2023_MINIAOD.root")
+.ls
+Events->Print();
+.q
+TFile *_file0 = TFile::Open("wplus-Run3_2023_NANOAOD.root")
+.ls
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("wplus-Run3_2023_MINIAOD.root")
+Events->Print()
+new TBrowser
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->Print()
+Events->GetEntry(0);
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-MINIAOD.root")
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-AOD.root")
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM.root")
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+.ls
+Events->Print()
+.q
+TFile *_file0 = TFile::Open("multijet_M500-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("multijet_M500-Run3_2023-SIM_inLHE.root")
+.ls
+Events->GetEntries()
+TFile *_file0 = TFile::Open("output/multijet_M500-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+.q
+TFile *_file0 = TFile::Open("output/multijet_M500-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("output/multijet_M500-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+.ls
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-SIM_inLHE.root")
+.ls
+Events->GetEntries()
+exit
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("output/trijet_nopyth-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("/uscms/home/ashahab/nobackup/simulation/output/trijet_10k-Run3_2023-SIM.root")
+TFile *f = TFile::Open("trijet_10k-Run3_2023-SIM.root");
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+Events->GetEntries()
+TFile *_file0 = TFile::Open("pp_gg.root")
+ls
+.l
+.ls
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+.ls
+events->Print()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+.ls
+Events->Print()
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.8
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("wplusjqqjet.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-NANOAOD.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_pyth10k-Run3_2023-SIM.root")
+.q
+TFile *_file0 = TFile::Open("dummy_tri-10-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+ .q
+TFile *_file0 = TFile::Open("dummy_tri-10-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.8
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-NANOAOD.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet-Run3_2023-SIM.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth.root")
+TFile *_file0 = TFile::Open("trijet_nopyth.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-NANOAOD.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy2.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy2-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy3.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy3-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy1-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("dummy2-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet.root")
+Events->GetEntries()
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet-Run3_2023-SIM.root")
+.q
+TFile *_file0 = TFile::Open("trijet-Run3_2023-SIM_inLHE.root")
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM.root")
+Events->GetEntries()
+ls
+cd ../
+;s
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM.root")
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy-Run3_2023-SIM_inLHE.root")
+.q
+TFile *_file0 = TFile::Open("susy.root")
+events->GetEntries()
+.Q
+TFile *_file0 = TFile::Open("trijet-Run3_2023-SIM.root")
+events->GetEntries()
+eEvents->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+Events->Print();
+Events->Scan("nGenJet");
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+Events->Print();
+Events->Scan("nGenJet");
+Events->Scan("nGenJet");
+Events->Print();
+Events->Print("*pdgid*");
+Events->Print("*id*");
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-NANOAOD.root")
+Events->Print("*id*");
+Events->Print("*pid*");
+Events->Scan("GenPart_pdgId")
+Events->Print("GenPart_pdgId");
+Events->Scan("nGenJet");
+Events->Scan("GenPart_pdgId");
+.q
+TFile *_file0 = TFile::Open("susy_1mil-Run3_2023-SIM_inLHE.root")
+Events->Print();
+Events->GetEntries()
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pentajet-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("pp_gg.root")
+events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy_1mil-Run3_2023-SIM.root")
+events->GetEntries()
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("susy_20k-Run3_2023-SIM.root")
+.q
+TFile *_file0 = TFile::Open("susy_20k-Run3_2023-SIM_inLHE.root")
+.q
+TFile *_file0 = TFile::Open("susy_1mil-Run3_2023-RAW.root")
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-SIM_inLHE.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_pyth10k-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_nopyth-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_pyth10k-Run3_2023-SIM.root")
+Events->GetEntries()
+.q
+TFile *_file0 = TFile::Open("trijet_10k-Run3_2023-NANOAOD.root")
+Events->GetEntries()
+.q

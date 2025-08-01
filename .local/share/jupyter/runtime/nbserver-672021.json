@@ -1,0 +1,12 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "notebook_dir": "/uscms/homes/a/ashahab/assignment",
+  "password": true,
+  "pid": 672021,
+  "port": 8888,
+  "secure": false,
+  "sock": "",
+  "token": "",
+  "url": "http://127.0.0.1:8888/"
+}

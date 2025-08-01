@@ -1,0 +1,2 @@
+/uscms_data/d3/ashahab/miniforge3
+/uscms_data/d3/ashahab/miniforge3/envs/ml_proj

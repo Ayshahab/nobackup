@@ -1,0 +1,65 @@
+n
+exit
+import model sm-ckm
+define ell+ = e+ mu+ ta+
+define ell- = e- mu- ta-
+generate p p > w+, w+ > ell+ vl @0
+output wplustest_4f_LO -nojpeg
+ display wplustest_4f_LO
+ls
+display wplustest_4f_LO/SubProcesses/P0_qq_wp_wp_lvl/matrix*.jpeg
+exit
+set run_card nevents 5000
+launch
+launch wplustest_4f_LO
+ launch wplustest_4f_LO
+import model sm-ckm
+define ell+ = e+ mu+ ta+
+define ell- = e- mu- ta-
+generate p p > w+, w+ > ell+ vl @0
+output wplustest_4f_LO -nojpeg
+y
+exit
+launch wplustest_4f_LO
+exit
+ launch wplustest_4f_LO
+exit
+import model sm-ckm
+define ell+ = e+ mu+ ta+
+define ell- = e- mu- ta-
+generate p p > w+, w+ > ell+ vl @0
+output wplustest_4f_LO -nojpeg
+launch
+launch wplustest_4f_LO/
+2
+s
+nano *run_card.dat
+exit
+add process p p > w-, w- > ell- vl-
+import model sm-ckm
+define ell+ = e+ mu+ ta+
+define ell- = e- mu- ta-
+add process p p > w-, w- > ell- vl-
+generate p p > w+, w+ > ell+ vl @0
+add process p p > w-, w- > ell- vl-
+ add process p p> w- , w- > ell- vl-
+launch wplustest_4f_LO
+1
+exit
+exit 
+launch wplustest_4f_LO
+1
+exit
+0
+exit
+n
+MG5_aMC>launch wplustest_4f_LO
+launch wplustest_4f_LO
+exit
+install pythia
+install pythia8
+exit
+y
+n
+install mg5amc_py8_interface
+exit

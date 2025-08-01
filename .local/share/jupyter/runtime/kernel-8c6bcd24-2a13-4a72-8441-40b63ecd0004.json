@@ -1,0 +1,13 @@
+{
+  "shell_port": 57619,
+  "iopub_port": 60533,
+  "stdin_port": 35457,
+  "control_port": 48991,
+  "hb_port": 38025,
+  "ip": "127.0.0.1",
+  "key": "f0d75bf0-eca022ff2b2459b979917b04",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/uscms/homes/a/ashahab/assignment/exercises/1_iris/iris.ipynb"
+}

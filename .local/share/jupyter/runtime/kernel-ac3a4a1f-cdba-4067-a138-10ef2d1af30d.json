@@ -1,0 +1,13 @@
+{
+  "shell_port": 43467,
+  "iopub_port": 53815,
+  "stdin_port": 43155,
+  "control_port": 57349,
+  "hb_port": 40693,
+  "ip": "127.0.0.1",
+  "key": "038a514f-f44c38cbe59bd8d67906500f",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/uscms_data/d3/ashahab/work/wpythia.ipynb"
+}

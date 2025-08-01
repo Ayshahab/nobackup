@@ -1,0 +1,13 @@
+{
+  "shell_port": 60351,
+  "iopub_port": 57441,
+  "stdin_port": 59695,
+  "control_port": 53229,
+  "hb_port": 54449,
+  "ip": "127.0.0.1",
+  "key": "49bba2c1-5feb610a80b03f7d2662a882",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/uscms_data/d3/ashahab/work/wplusjqqjet.ipynb"
+}

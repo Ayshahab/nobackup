@@ -1,0 +1,8 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+opendata.cern.ch	0	1	1749219841	31556926
+raw.githubusercontent.com	0	0	1749582546	31536000
+cernbox.cern.ch	0	0	1750545079	63072000
+gitlab.cern.ch	0	1	1751991285	31536000
+github.com	0	1	1752788705	31536000

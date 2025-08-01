@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 797931,
+  "port": 8888,
+  "root_dir": "/uscms_data/d3/ashahab/PURSUE-scikithep/CMSSW_14_1_0_pre3/src",
+  "secure": false,
+  "sock": "",
+  "token": "e3c79f1d491a1e0810d25632af5d9e5dfcc2da209978b114",
+  "url": "http://localhost:8888/",
+  "version": "2.12.1"
+}

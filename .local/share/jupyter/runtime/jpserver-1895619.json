@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "password": true,
+  "pid": 1895619,
+  "port": 8888,
+  "root_dir": "/uscms/homes/a/ashahab/assignment",
+  "secure": false,
+  "sock": "",
+  "token": "",
+  "url": "http://127.0.0.1:8888/",
+  "version": "2.16.0"
+}

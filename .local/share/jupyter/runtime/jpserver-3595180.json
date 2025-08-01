@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "password": true,
+  "pid": 3595180,
+  "port": 8889,
+  "root_dir": "/uscms_data/d3/ashahab/work",
+  "secure": false,
+  "sock": "",
+  "token": "",
+  "url": "http://127.0.0.1:8889/",
+  "version": "2.16.0"
+}

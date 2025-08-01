@@ -1,0 +1,12 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "notebook_dir": "/uscms_data/d3/ashahab/software-carpentry",
+  "password": false,
+  "pid": 840515,
+  "port": 9999,
+  "secure": false,
+  "sock": "",
+  "token": "de8b5043dc8584223629507baa4cc9f3a66feb4ba5eb69fd",
+  "url": "http://127.0.0.1:9999/"
+}

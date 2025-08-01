@@ -1,0 +1,12 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "notebook_dir": "/uscms_data/d3/ashahab/codingdojo/CMSSW_14_1_0_pre3/src/Coding-Dojo",
+  "password": false,
+  "pid": 3503548,
+  "port": 9999,
+  "secure": false,
+  "sock": "",
+  "token": "4d356c89e97d42af2cabfc392dbcd534f6e9f1bb1a8b54d6",
+  "url": "http://127.0.0.1:9999/"
+}

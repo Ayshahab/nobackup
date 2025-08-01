@@ -1,0 +1,12 @@
+{
+  "base_url": "/",
+  "hostname": "127.0.0.1",
+  "notebook_dir": "/uscms/homes/a/ashahab/work",
+  "password": false,
+  "pid": 2234903,
+  "port": 8889,
+  "secure": false,
+  "sock": "",
+  "token": "41dcedd15a8428b0042ee928b9b6a811b023f555fd5e6978",
+  "url": "http://127.0.0.1:8889/"
+}

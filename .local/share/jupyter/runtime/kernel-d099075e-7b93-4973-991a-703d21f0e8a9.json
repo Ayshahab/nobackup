@@ -1,0 +1,12 @@
+{
+  "shell_port": 45931,
+  "iopub_port": 41613,
+  "stdin_port": 58001,
+  "control_port": 44403,
+  "hb_port": 56597,
+  "ip": "127.0.0.1",
+  "key": "ab73bcb3-a65b181aabccecf1d917d511",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": ""
+}
